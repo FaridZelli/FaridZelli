@@ -8,21 +8,6 @@
 Zoom into videos on almost any website
 - 🦊 [Toggley](https://github.com/FaridZelli/Toggley)  
 A Light/Dark mode toggle button for Firefox
-### Games
-
-<table>
-  <tr>
-    <td colspan="2" align="center"><br>🏔️ <a href="https://github.com/SimorghAndZal/simorghandzal.github.io">Simorgh & Zal</a><br><br></td>
-  </tr>
-  <tr>
-    <td width="50%" align="center"><br>👾 <a href="https://simorghandzal.github.io/">Play Now</a><br><br></td>
-    <td width="50%" align="center"><br>🏆 <a href="https://github.com/SimorghAndZal/simorghandzal.github.io/discussions/1">High Scores</a><br><br></td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center"><br>Soar through the snowy peaks of the Alborz mountains<br><br></td>
-  </tr>
-</table>
-
 ### Scripts
 - 📚️ [Linux Scripts](https://github.com/FaridZelli/LinuxScripts)  
 Post-install scripts for various Linux distributions
@@ -46,6 +31,21 @@ An awesome theater mode skin for MusicBee
 Improved Persian (فارسی) keyboard layouts for Windows and Linux
 - 💻 [ISW Modern](https://github.com/FaridZelli/ISW-Modern)  
 Fan control service for MSI Laptops on Linux
+### Games
+
+<table>
+  <tr>
+    <td colspan="2" align="center"><br><a href="https://github.com/SimorghAndZal/simorghandzal.github.io">Simorgh & Zal</a><br><br></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><br>👾 <a href="https://simorghandzal.github.io/">Play Now</a><br><br></td>
+    <td width="50%" align="center"><br>🏆 <a href="https://github.com/SimorghAndZal/simorghandzal.github.io/discussions/1">High Scores</a><br><br></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><br>Soar through the snowy peaks of the Alborz mountains 🏔️<br><br></td>
+  </tr>
+</table>
+
 # Spotlight
 ### Blocklists
 - [AdGuard Filters](https://github.com/AdguardTeam/AdguardFilters)
