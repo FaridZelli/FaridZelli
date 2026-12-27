@@ -8,6 +8,9 @@
 Zoom into videos on almost any website
 - 🦊 [Toggley](https://github.com/FaridZelli/Toggley)  
 A Light/Dark mode toggle button for Firefox
+### Development tools
+- ✒️ [Zal](https://github.com/FaridZelli/Zal)  
+Render Markdown into your own HTML template
 ### Scripts
 - 📚️ [Linux Scripts](https://github.com/FaridZelli/LinuxScripts)  
 Post-install scripts for various Linux distributions
