@@ -45,7 +45,7 @@ Fan control service for MSI Laptops on Linux
     <td width="50%" align="center"><br>🏆 <a href="https://github.com/SimorghAndZal/simorghandzal.github.io/discussions/1">High Scores</a><br><br></td>
   </tr>
   <tr>
-    <td colspan="2" align="center"><br>Soar through the snowy peaks of the Alborz mountains 🏔️<br><br></td>
+    <td colspan="2" align="center"><br>Soar through the snowy peaks of the<br>Alborz mountains 🏔️<br><br></td>
   </tr>
 </table>
 
